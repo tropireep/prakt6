@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 6 - Поштова форма</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="form-wrapper">
+        <h2>Написати листа</h2>
+        
+        <form name="emailForm" action="mailto:mashakami2008@gmail.com" method="post" enctype="text/plain" onsubmit="return checkMailForm()">
+            
+            <div class="form-row">
+                <label for="userName">Ваше ім'я:</label>
+                <input type="text" id="userName" name="Name">
+            </div>
+            
+            <div class="form-row">
+                <label for="userSubject">Тема:</label>
+                <input type="text" id="userSubject" name="Subject">
+            </div>
+            
+            <div class="form-row">
+                <label for="userMessage">Повідомлення:</label>
+                <textarea id="userMessage" name="Message" rows="5"></textarea>
+            </div>
+            
+            <div class="form-row buttons">
+                <input type="submit" value="Відправити">
+                <input type="reset" value="Очистити">
+            </div>
+            
+        </form>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>

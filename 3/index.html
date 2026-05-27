@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 3</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h2>Запитання: Що літає?</h2>
+        
+        <form name="quizForm">
+            <label for="answerSelect">Можливі відповіді:</label>
+            <select id="answerSelect" name="answer">
+                <option value="dog">Собака</option>
+                <option value="bird">Птах</option>
+                <option value="cat">Кіт</option>
+            </select>
+            
+            <br><br>
+            <input type="button" class="check-btn" value="Перевірка рішення" onclick="checkQuiz()">
+        </form>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>

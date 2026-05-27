@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; /* Світлий білий фон */
+    color: #000000;
+    margin: 30px;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    border: 1px solid #000000; /* Проста чорна рамка навколо форми */
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #000000;
+    border-radius: 0; /* Строгі прямі кути */
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 8px 15px;
+    border: 1px solid #000000;
+    border-radius: 0; /* Квадратні кнопки */
+    background-color: #eeeeee; /* Світло-сірий фон кнопок */
+    color: #000000;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #dddddd; /* Трохи темнішають при наведенні */
+}

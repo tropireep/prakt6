@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dadcf5; /* Чисто білий фон */
+    color: #000000;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.registration-container {
+    background-color: #a4a7c8;
+    padding: 30px;
+    border: 1px solid #000000; /* Чітка чорна рамка замість тіні */
+    border-radius: 0; /* Жодних заокруглень */
+    box-shadow: none; /* Прибрали тінь */
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    color: #000000;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #000000; /* Строга рамка */
+    border-radius: 0; /* Квадратні кути */
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+    color: #000000;
+    padding: 0 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #000000;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #000000;
+    border-radius: 0; /* Строгі прямі кути */
+    box-sizing: border-box; 
+    outline: none;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #000000;
+    border-radius: 0; /* Квадратні кнопки */
+    background-color: #eeeeee; /* Світло-сірий фон, як у попередніх завданнях */
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #dddddd; /* Трохи темнішають при наведенні */
+}

@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; /* Темний фон сторінки */
+    color: #000000; /* Світлий текст */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: #8a8a8a; /* Темно-сірий фон контейнера */
+    padding: 30px;
+    border-radius: 0; /* Строгі прямі кути */
+    width: 100%;
+    max-width: 320px;
+}
+
+h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #b3b3b3;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #a5a5a5; /* Темні поля вводу */
+    color: #ffffff;
+    border: 1px solid #bebebe;
+    border-radius: 0; /* Жодних заокруглень */
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border-color: #3b82f6; /* Синя рамка при виділенні */
+}
+
+/* Окремий стиль для заблокованого поля результату */
+.result-group input {
+    background-color: #bcbcbc;
+    color: #4ade80; /* Яскраво-зелений акцент для результату */
+    font-weight: bold;
+    border-color: #bcbcbc;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+input[type="button"],
+input[type="reset"] {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 0; /* Прямі кути для кнопок */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+input[type="button"] {
+    background-color: #2563eb; /* Активна синя кнопка */
+    color: white;
+}
+
+input[type="button"]:hover {
+    background-color: #1d4ed8;
+}
+
+input[type="reset"] {
+    background-color: #4b5563; /* Спокійна сіра кнопка */
+    color: #ffffff;
+}
+
+input[type="reset"]:hover {
+    background-color: #374151;
+}

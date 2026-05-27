@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; /* Світлий білий фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.quiz-container {
+    background-color: #ffffff;
+    padding: 30px 50px;
+    border: 1px solid #000000; /* Строга чорна рамка */
+    border-radius: 0; /* Жодних заокруглень */
+    box-shadow: none; 
+    text-align: center;
+}
+
+h2 {
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 18px;
+    color: #000000;
+    font-weight: bold; /* Зробив текст жирнішим для кращого вигляду */
+}
+
+select {
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #000000; /* Чорна рамка для випадаючого списку */
+    border-radius: 0; /* Прямі кути */
+    margin-left: 10px;
+    cursor: pointer;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.check-btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: #6a7d68; /* Класична сіра кнопка */
+    color: #000000;
+    border: 1px solid #000000; /* Чорна рамка */
+    border-radius: 0; /* Квадратна кнопка */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.check-btn:hover {
+    background-color: #536650; /* Кнопка трохи темнішає при наведенні */
+}

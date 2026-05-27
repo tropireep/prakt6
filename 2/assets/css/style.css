@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d1ffd9; /* Змінено на чисто білий */
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.test-container {
+    background-color: #a5dbae;
+    padding: 20px 40px;
+    border: 1px solid #000000; /* Додано строгу чорну рамку */
+    border-radius: 0; /* Жодних заокруглень */
+    box-shadow: none; /* Прибрано тінь */
+    text-align: center;
+}
+
+h2 {
+    color: #000000; /* Чорний текст */
+    margin-bottom: 5px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 100%;
+    border: 1px solid #000000; /* Чорна рамка для таблиці */
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #000000; /* Чорні межі для комірок */
+}
+
+th {
+    background-color: #81b089; /* Світло-сірий фон для заголовків таблиці */
+    font-weight: bold;
+}
+
+label {
+    margin: 0 10px;
+    cursor: pointer;
+    color: #000000;
+}
+
+.check-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #169967; /* Класична сіра кнопка */
+    color: #000000;
+    border: 1px solid #000000; /* Чорна рамка для кнопки */
+    border-radius: 0; /* Прямі кути */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.check-btn:hover {
+    background-color: #dddddd; /* Трохи темнішає при наведенні */
+}
